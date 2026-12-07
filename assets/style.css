@@ -389,6 +389,17 @@ h3 { font-size: 1.2rem; }
   max-width: 26rem;
 }
 
+.org-photo { display: block; width: 96px; margin-bottom: 0.75rem; }
+
+.org-photo img {
+  display: block;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--rule);
+}
+
 .org-role {
   font-size: 0.8rem;
   font-weight: 600;
@@ -446,6 +457,7 @@ h3 { font-size: 1.2rem; }
 
 @media (min-width: 52rem) {
   .org-head { margin-inline: auto; text-align: center; position: relative; }
+  .org-photo { margin-inline: auto; }
 
   /* line down from the director */
   .org-head::after {
