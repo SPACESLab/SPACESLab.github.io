@@ -517,9 +517,28 @@ h3 { font-size: 1.2rem; }
 
 .crumbs { font-size: 0.95rem; margin-bottom: 1.5rem; }
 
+.person-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 2rem;
+  margin-bottom: 2.25rem;
+}
+
+.person-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--rule);
+  background: var(--paper-2);
+}
+
+.person-head > div { flex: 1 1 18rem; }
+
 .person-page h1 { font-size: clamp(2rem, 4.5vw, 3rem); margin-bottom: 0.5rem; }
 
-.person-role { font-size: 1.15rem; color: var(--ink-soft); margin-bottom: 2rem; }
+.person-role { font-size: 1.15rem; color: var(--ink-soft); margin: 0; }
 
 .person-page .prose h2 { font-size: 1.3rem; margin: 2rem 0 0.75rem; }
 
