@@ -5,39 +5,27 @@
   /* Brand colours, sampled from the logos in Logo/ */
   --brand-dark: #0E3B2E;
   --brand-mint: #EAF6EF;
+  --brand-green: #1FA86B;
   --lime: #9BD54A;
 
-  --paper: #F2F5F5;
-  --paper-2: #E6ECED;
-  --ink: #0E3B2E;
-  --ink-soft: #2F5A4B;
-  --plan: #6A8F80;
-  --rule: #C9D5D9;
-  --signal: #11734A;
-  --on-signal: #FFFFFF;
+  /* The site always uses its dark theme, whatever the visitor's system setting. */
+  color-scheme: dark;
+  --paper: #0E161C;
+  --paper-2: #131E26;
+  --ink: #E5ECEF;
+  --ink-soft: #A9BAC3;
+  --plan: #7F96A4;
+  --rule: #263742;
+  --signal: #1FA86B;
+  --on-signal: #0E161C;
   --green: #1FA86B;
-  --assure: #0F7575;
+  --assure: #2EC4A0;
 
   --display: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   --gutter: clamp(1rem, 4vw, 2rem);
   --section: clamp(3rem, 8vw, 5.5rem);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #0E161C;
-    --paper-2: #131E26;
-    --ink: #EAF6EF;
-    --ink-soft: #A9CBBB;
-    --plan: #6F978A;
-    --rule: #263742;
-    --signal: #9BD54A;
-    --on-signal: #0E161C;
-    --green: #2EC4A0;
-    --assure: #2EC4A0;
-  }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -97,7 +85,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Header */
 
-.site-header { background: var(--brand-dark); }
+.site-header { background: var(--brand-mint); }
 
 .bar {
   display: flex;
@@ -137,10 +125,10 @@ nav a {
 }
 nav a:hover { color: var(--ink); text-decoration: underline; }
 
-.site-header nav a { color: #CFE6DA; font-weight: 500; }
-.site-header nav a:hover { color: #FFFFFF; }
-.site-header nav a[aria-current="page"] { color: var(--lime); }
-.site-header :focus-visible { outline-color: var(--lime); }
+.site-header nav a { color: var(--brand-dark); font-weight: 500; }
+.site-header nav a:hover { color: #11734A; }
+.site-header nav a[aria-current="page"] { color: #11734A; text-decoration: underline; }
+.site-header :focus-visible { outline-color: #11734A; }
 
 /* Hero */
 
@@ -310,9 +298,6 @@ h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); letter-spacing: -0.015em; }
   border-radius: 8px;
 }
 
-@media (prefers-color-scheme: dark) {
-  .logo-vertical { background: var(--brand-mint); }
-}
 
 h3 { font-size: 1.2rem; }
 
@@ -665,10 +650,10 @@ address p { margin-bottom: 0.4rem; }
 /* Footer */
 
 .site-footer {
-  background: var(--brand-dark);
+  background: var(--brand-mint);
   padding-block: 2rem;
   font-size: 0.9rem;
-  color: #CFE6DA;
+  color: #2F5A4B;
 }
 
 [id] { scroll-margin-top: 1rem; }
